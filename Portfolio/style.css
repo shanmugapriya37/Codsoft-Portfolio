@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(to right, #667eea, #764ba2);
+    color: #333;
+    text-align: center;
+}
+
+/* Header */
+header {
+    padding: 50px 20px;
+    color: white;
+}
+
+header h1 {
+    font-size: 3rem;
+}
+
+header p {
+    font-size: 1.2rem;
+    margin-top: 10px;
+}
+
+/* Card Layout with BOLD BORDER */
+.card {
+    background: white;
+    margin: 35px auto;
+    padding: 35px;
+    width: 85%;
+    max-width: 900px;
+    border-radius: 22px;
+
+    /* BOLD BORDER */
+    border: 6px solid transparent;
+    background-clip: padding-box;
+    position: relative;
+
+    box-shadow: 0 12px 35px rgba(0,0,0,0.2);
+}
+
+/* Gradient Border Effect */
+.card::before {
+    content: "";
+    position: absolute;
+    top: -6px;
+    left: -6px;
+    right: -6px;
+    bottom: -6px;
+    background: linear-gradient(135deg, #ff758c, #667eea, #43cea2);
+    border-radius: 26px;
+    z-index: -1;
+}
+
+/* About Image with Bold Border */
+.about img {
+    width: 160px;
+    border-radius: 50%;
+    border: 6px solid #764ba2;
+    margin: 20px 0;
+}
+
+/* Skills */
+.skill-box span {
+    display: inline-block;
+    background: linear-gradient(to right, #ff758c, #ff7eb3);
+    color: white;
+    padding: 12px 20px;
+    margin: 8px;
+    border-radius: 30px;
+    font-weight: bold;
+    border: 3px solid #fff;
+}
+
+/* Projects */
+.project-card {
+    margin-top: 30px;
+    padding: 20px;
+    border: 4px solid #667eea;
+    border-radius: 18px;
+}
+
+.project-card img {
+    width: 260px;
+    border-radius: 15px;
+    margin-top: 12px;
+    border: 4px solid #764ba2;
+}
+
+/* Resume Button */
+.resume a {
+    display: inline-block;
+    background: linear-gradient(to right, #43cea2, #185a9d);
+    color: white;
+    padding: 15px 35px;
+    border-radius: 35px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+    border: 4px solid white;
+}
+
+/* Contact */
+.contact p {
+    margin: 10px 0;
+    font-weight: 600;
+}
+
+/* Footer */
+footer {
+    color: white;
+    padding: 25px 0;
+    margin-top: 40px;
+    font-weight: 500;
+}
